@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "video": {
+      "id": 1,
+      "title": "CHATGPT VS CLAUDE VS GEMINI - Parte 1",
+      "format": "Main Video (10min)",
+      "scheduled_date": "2026-07-19",
+      "scheduled_time": "14:00",
+      "seo": [
+        "claude",
+        "inteligencia artificial",
+        "comparacao 2025",
+        "inovacao",
+        "chatgpt",
+        "produtividade",
+        "anthropic",
+        "chatbot",
+        "openai",
+        "vs",
+        "google",
+        "melhor ia",
+        "tecnologia",
+        "ia",
+        "gemini"
+      ],
+      "status": "pending"
+    },
+    "scheduled_date": "2026-07-19",
+    "scheduled_time": "14:00",
+    "status": "scheduled",
+    "created_at": "2026-07-19T15:00:52.623413"
+  },
+  {
+    "id": 2,
+    "video": {
+      "id": 2,
+      "title": "CHATGPT VS CLAUDE VS GEMINI - Parte 2",
+      "format": "Short (60s)",
+      "scheduled_date": "2026-07-22",
+      "scheduled_time": "15:00",
+      "seo": [
+        "claude",
+        "inteligencia artificial",
+        "comparacao 2025",
+        "inovacao",
+        "chatgpt",
+        "produtividade",
+        "anthropic",
+        "chatbot",
+        "openai",
+        "vs",
+        "google",
+        "melhor ia",
+        "tecnologia",
+        "ia",
+        "gemini"
+      ],
+      "status": "pending"
+    },
+    "scheduled_date": "2026-07-22",
+    "scheduled_time": "15:00",
+    "status": "scheduled",
+    "created_at": "2026-07-19T15:00:52.623424"
+  },
+  {
+    "id": 3,
+    "video": {
+      "id": 3,
+      "title": "CHATGPT VS CLAUDE VS GEMINI - Parte 3",
+      "format": "Tutorial (8min)",
+      "scheduled_date": "2026-07-25",
+      "scheduled_time": "16:00",
+      "seo": [
+        "claude",
+        "inteligencia artificial",
+        "comparacao 2025",
+        "inovacao",
+        "chatgpt",
+        "produtividade",
+        "anthropic",
+        "chatbot",
+        "openai",
+        "vs",
+        "google",
+        "melhor ia",
+        "tecnologia",
+        "ia",
+        "gemini"
+      ],
+      "status": "pending"
+    },
+    "scheduled_date": "2026-07-25",
+    "scheduled_time": "16:00",
+    "status": "scheduled",
+    "created_at": "2026-07-19T15:00:52.623430"
+  }
+]
