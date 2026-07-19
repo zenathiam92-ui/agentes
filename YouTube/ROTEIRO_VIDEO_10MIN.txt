@@ -1,0 +1,267 @@
+================================================================================
+                    ROTEIRO: VÍDEO DE 10 MINUTOS
+                 "CHATGPT vs CLAUDE vs GEMINI 2025"
+================================================================================
+
+--------------------------------------------------------------------------------
+                              🎬 INTRODUÇÃO
+                              (0:00 - 0:45)
+--------------------------------------------------------------------------------
+
+[HOOK - PRIMEIROS 3 SEGUNDOS]:
+"Se você ainda paga R$100 por mês na IA errada, eu vou te mostrar qual 
+vale mais a pena EM 2025. Fica até o final que você vai economizar 
+dinheiro E ser mais produtivo."
+
+[CONTEXTO]:
+"Salve, pessoal! Sejam muito bem-vindos de volta ao canal! Hoje é dia de 
+comparação pesada. Eu separei as três IAs mais poderosas do mercado: 
+ChatGPT, da OpenAI, Gemini, do Google, e Claude, da Anthropic."
+
+"Eu testei cada uma delas por SEMANAS. Codificação, escrita, pesquisa, 
+tudo. E o resultado? Surpreendeu até mim."
+
+"Antes de começar: já deixa aquele like, se inscreve no canal e ativa 
+o sininho. Vamos lá!"
+
+--------------------------------------------------------------------------------
+                          📊 SEÇÃO 1: VISÃO GERAL
+                              (0:45 - 2:00)
+--------------------------------------------------------------------------------
+
+"Primeiro, vamos entender o cenário."
+
+"ChatGPT... todo mundo conhece. Foi ele que começou essa revolução. 
+Gratuito para usar, mas o plano Plus custa cerca de 100 reais por mês 
+e te dá acesso ao modelo mais poderoso."
+
+"Gemini, antigamente conhecido como Bard, é a aposta do Google. Ele 
+tem integração nativa com Google Docs, Sheets, Drive... Se você vive 
+no ecossistema Google, essa é uma grande vantagem."
+
+"Claude, da Anthropic, é o mais novo queridinho da galera. Especialmente 
+entre programadores e escritores. Ele é conhecido por seguir instruções 
+ao pé da letra e manter um tom de voz consistente."
+
+"Agora... qual deles realmente entrega mais no dia a dia? Vou te mostrar 
+na prática!"
+
+--------------------------------------------------------------------------------
+                            💻 SEÇÃO 2: CODIFICAÇÃO
+                              (2:00 - 4:00)
+--------------------------------------------------------------------------------
+
+[VÍDEO: Mostrar tela com código]
+
+"Vamos começar pelo que muitos de vocês vieram aqui querendo saber: 
+programação."
+
+"Eu dei o MESMO desafio para as três IAs. Pedi para criar um jogo de 
+Tetris completo, do zero, com gráficos bonitos."
+
+[COMPARAÇÃO NA TELA - TABELA]
+
+"ChatGPT entregou rápido, mas o código tinha alguns bugs que precisei 
+corrigir manualmente. O código estava funcional, mas não era o mais 
+limpo."
+
+"Gemini foi interessante. O código ficou bem organizado, e o melhor: 
+custo menos da metade do que o ChatGPT cobra para o mesmo resultado. 
+Excelente custo-benefício."
+
+"Claude... pessoal, o Claude foi OUTRO NIVEL. Ele não só criou o jogo 
+como ANTECIPOU problemas que eu teria no futuro. O código estava limpo, 
+bem documentado, e quase não precisei fazer ajustes."
+
+[VEREDITO CODING]
+
+"Se você é DEV, eu recomendo MUITO o Claude. A qualidade do código é 
+impressionante. Agora, se você quer economia sem sacrificar qualidade, 
+o Gemini é uma opção incrível."
+
+--------------------------------------------------------------------------------
+                            ✍️ SEÇÃO 3: ESCRITA
+                              (4:00 - 5:30)
+--------------------------------------------------------------------------------
+
+[VÍDEO: Mostrar texto sendo escrito]
+
+"Agora vamos para o teste que eu mais uso no dia a dia: escrita."
+
+"Eu pedi para cada IA escrever um email profissional para um cliente. 
+E aqui foi onde eu vi uma diferença ENORME."
+
+"ChatGPT escreveu rápido, como esperado. Mas o texto era... genérico. 
+Parecia que qualquer empresa poderia ter escrito aquilo.Bom para 
+brainstorming, mas precisava de muita edição."
+
+"Gemini integrou bem com meus documentos do Google, o que é útil se 
+você já usa Workspace. Mas ainda sim, o tom precisava de ajuste."
+
+"Claude... esse cara ME ENTENDEU. Eu dei o contexto do meu negócio, 
+do meu público-alvo, do meu tom de voz. E o que ele entregou? Um email 
+que parecia QUE EU TINHA ESCRITO. Não precisava de quase nenhuma 
+edição."
+
+[VEREDITO ESCRITA]
+
+"Para criação de conteúdo, blogs, emails profissionais... o Claude é 
+imbatível em manter a sua voz. O ChatGPT é ótimo para gerar ideias 
+rapidamente. E o Gemini? Se você já está no Google, a integração 
+facilita muito."
+
+--------------------------------------------------------------------------------
+                           🔬 SEÇÃO 4: PESQUISA
+                              (5:30 - 7:00)
+--------------------------------------------------------------------------------
+
+[VÍDEO: Mostrar pesquisa sendo feita]
+
+"Agora o teste que muita gente me pede: pesquisa."
+
+"Eu fiz a mesma pergunta para as três: 'Quais são as melhores práticas 
+de SEO em 2025?'"
+
+"ChatGPT respondeu rápido, como sempre. Mas... ele incluiu algumas fontes 
+que eu não consegui verificar. Parece que ele 'inventou' algumas 
+referências. Cuidado com isso!"
+
+"Claude foi mais honesto. Ele disse claramente quando não tinha certeza 
+de alguma informação e me deu links para verificar. Isso é muito importante 
+para quem trabalha com conteúdo."
+
+"Gemini conectou direto com o Google Search e me deu fontes reais, com 
+links verificáveis. Se pesquisa é seu trabalho, isso faz toda diferença."
+
+[VEREDITO PESQUISA]
+
+"Para pesquisa rápida e casual, o ChatGPT vence na velocidade. Para 
+pesquisa séria, com fontes verificáveis, Gemini ou Claude. Especificamente, 
+se você precisa de fontes acadêmicas, vá de Claude. Se precisa de conteúdo 
+da web atualizado, Gemini."
+
+--------------------------------------------------------------------------------
+                         💰 SEÇÃO 5: PREÇOS E PLANOS
+                              (7:00 - 8:30)
+--------------------------------------------------------------------------------
+
+[TELA COM COMPARAÇÃO DE PREÇOS]
+
+"Agora vamos falar do que realmente importa: quanto você vai gastar."
+
+[SITUAÇÃO BRASIL - MUITO IMPORTANTE!]
+
+"Todas as três têm versões gratuitas. Para quem está começando, isso já 
+é mais do que suficiente."
+
+"Planos pagos:"
+
+"ChatGPT Plus: cerca de 100 reais por mês. Vale a pena se você usa 
+muito para trabalho."
+
+"Claude Pro: também em torno de 100 reais. A melhor opção se você 
+trabalha com texto e código."
+
+"Gemini Advanced: aproximadamente 85 reais por mês. O mais barato dos 
+três, e com integração Google nativa. Excelente custo-benefício."
+
+"Para famílias: Todas oferecem planos familiares em torno de 130 reais. 
+Vale组团!"
+
+[DICA DE ECONOMIA]
+
+"Aqui vai uma dica: muitas vezes dá para conseguir descontos usando 
+links de cupom. Eu deixei vários links com desconto na descrição do 
+vídeo. Usa lá!"
+
+--------------------------------------------------------------------------------
+                          🏆 VEREDITO FINAL
+                              (8:30 - 9:30)
+--------------------------------------------------------------------------------
+
+[QUADRO COM TABELA FINAL]
+
+"Chegou a hora da verdade. Qual IA vence?"
+
+[NA TELA - RESUMO DEFINITIVO]
+
+"Para PROGRAMADORES e DESENVOLVEDORES: Claude. Simples assim. A qualidade 
+do código é incomparável."
+
+"Para ESCRITORES e MARKETERS: Também recomendo o Claude. Ele mantém seu 
+estilo e precisa de menos edição."
+
+"Para PESQUISADORES: Depende. Se quer velocidade, ChatGPT. Se quer 
+fontes confiáveis, Gemini."
+
+"Para QUEM JÁ USA GOOGLE: Gemini Advanced. A integração compensa."
+
+"Para QUEM QUER ECONOMIA: Gemini também. Melhor custo-benefício."
+
+"Para CRIAÇÃO MULTIMODAL (imagens e vídeos): ChatGPT ou Gemini. Ambos 
+têm geradores de imagem embutidos que melhoraram muito."
+
+[CONCLUSÃO]
+
+"Olha, a verdade é simples: não existe UMA IA perfeita para todos. 
+Existe a IA PERFEITA PARA CADA TRABALHO."
+
+"E o melhor de tudo? Todas têm versões gratuitas. Então você pode 
+testar cada uma HOJE e decidir qual se encaixa melhor na sua rotina."
+
+"Eu deixei links com vantagens e descontos exclusivos na descrição. 
+Confere lá!"
+
+--------------------------------------------------------------------------------
+                            📢 ENCERRAMENTO
+                              (9:30 - 10:00)
+--------------------------------------------------------------------------------
+
+[FINAL COM CTAs]
+
+"Galera, se esse vídeo te ajudou de alguma forma, deixa aquele LIKE 
+maroto. Isso ajuda demais o canal a crescer!"
+
+"Se você ainda não é inscrito, clica no botão vermelho aqui embaixo. 
+É de graça e você não perde nenhum conteúdo."
+
+"Ativa o sininho para receber notificações. Toda semana tem vídeo novo 
+com dicas de produtividade e tecnologia."
+
+"Agora me conta aqui nos comentários: qual IA você usa no dia a dia? 
+ChatGPT, Claude, Gemini ou outra? Eu quero saber! Vamos trocar ideia."
+
+"Um abraço enorme e nos vemos no próximo vídeo. Valeu, pessoal!"
+
+[TELA FINAL - FIM DO VÍDEO]
+
+--------------------------------------------------------------------------------
+                        ✅ FIM DO ROTEIRO PRINCIPAL
+--------------------------------------------------------------------------------
+
+================================================================================
+                       ROTEIRO: SHORT (30-60 segundos)
+================================================================================
+
+[ABERTURA - 0:00-0:05]
+Texto na tela: "🤯3 IAs, 1 VENCEDOR?"
+
+[CORTE RÁPIDO - 0:05-0:15]
+Mostrar tela dividida:
+- ChatGPT | Claude | Gemini
+
+[CORTE - 0:15-0:30]
+Animação de teste
+Texto: "CODING: Claude wins"
+"ESCRITA: Claude wins"
+"PESQUISA: Depende..."
+
+[FINAL - 0:30-0:45]
+Resultado final com os logos
+"🏆 CLAUDE: Melhor IA geral 2025?"
+
+[CTA - 0:45-0:60]
+"Vídeo completo no canal!"
+🎵 Som trending de fundo
+
+================================================================================

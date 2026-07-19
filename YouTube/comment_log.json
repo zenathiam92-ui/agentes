@@ -1,0 +1,170 @@
+{
+  "generated_at": "2026-07-19T15:04:24.961124",
+  "stats": {
+    "total_processed": 8,
+    "total_replied": 7,
+    "high_priority": 0,
+    "by_sentiment": {
+      "positive": 5,
+      "negative": 0,
+      "question": 3,
+      "help": 0
+    }
+  },
+  "comments": [
+    {
+      "comment_id": "c001",
+      "author": "@usuario123",
+      "text": "Amei o vídeo! Muito bem explicado! 🎉",
+      "sentiment": {
+        "sentiment": "positive",
+        "scores": {
+          "positive": 1,
+          "negative": 0,
+          "question": 0,
+          "help": 0
+        },
+        "confidence": 1
+      },
+      "keywords": [],
+      "suggested_response": "Obrigado pelo feedback positivo! 🎉 Fico feliz que gostou!",
+      "requires_attention": false,
+      "priority": "normal"
+    },
+    {
+      "comment_id": "c002",
+      "author": "@techlover",
+      "text": "Qual a melhor IA para iniciantes?",
+      "sentiment": {
+        "sentiment": "positive",
+        "scores": {
+          "positive": 1,
+          "negative": 0,
+          "question": 2,
+          "help": 0
+        },
+        "confidence": 2
+      },
+      "keywords": [],
+      "suggested_response": "Obrigado pelo feedback positivo! 🎉 Fico feliz que gostou!",
+      "requires_attention": false,
+      "priority": "normal"
+    },
+    {
+      "comment_id": "c003",
+      "author": "@novouser",
+      "text": "Péssima qualidade de áudio 😤",
+      "sentiment": {
+        "sentiment": "question",
+        "scores": {
+          "positive": 0,
+          "negative": 0,
+          "question": 1,
+          "help": 0
+        },
+        "confidence": 1
+      },
+      "keywords": [],
+      "suggested_response": "Ótima pergunta! Responderei em breve em um vídeo específico! 👀",
+      "requires_attention": true,
+      "priority": "normal"
+    },
+    {
+      "comment_id": "c004",
+      "author": "@fã fiel",
+      "text": "Parabéns pelo conteúdo! Melhor canal! ❤️",
+      "sentiment": {
+        "sentiment": "positive",
+        "scores": {
+          "positive": 1,
+          "negative": 0,
+          "question": 0,
+          "help": 0
+        },
+        "confidence": 1
+      },
+      "keywords": [],
+      "suggested_response": "Obrigado pelo feedback positivo! 🎉 Fico feliz que gostou!",
+      "requires_attention": false,
+      "priority": "normal"
+    },
+    {
+      "comment_id": "c005",
+      "author": "@devmaster",
+      "text": "Como usar o Claude para programação?",
+      "sentiment": {
+        "sentiment": "question",
+        "scores": {
+          "positive": 0,
+          "negative": 0,
+          "question": 2,
+          "help": 0
+        },
+        "confidence": 2
+      },
+      "keywords": [],
+      "suggested_response": "Ótima pergunta! Responderei em breve em um vídeo específico! 👀",
+      "requires_attention": true,
+      "priority": "normal"
+    },
+    {
+      "comment_id": "c006",
+      "author": "@randomuser",
+      "text": "Link de afiliados onde?",
+      "sentiment": {
+        "sentiment": "question",
+        "scores": {
+          "positive": 0,
+          "negative": 0,
+          "question": 2,
+          "help": 0
+        },
+        "confidence": 2
+      },
+      "keywords": [],
+      "suggested_response": "Ótima pergunta! Responderei em breve em um vídeo específico! 👀",
+      "requires_attention": true,
+      "priority": "normal"
+    },
+    {
+      "comment_id": "c007",
+      "author": "@sugestor",
+      "text": "Sugestão: façam um vídeo sobre Prompt Engineering!",
+      "sentiment": {
+        "sentiment": "positive",
+        "scores": {
+          "positive": 0,
+          "negative": 0,
+          "question": 0,
+          "help": 0
+        },
+        "confidence": 0
+      },
+      "keywords": [
+        "sugestão"
+      ],
+      "suggested_response": null,
+      "requires_attention": true,
+      "priority": "normal"
+    },
+    {
+      "comment_id": "c008",
+      "author": "@inscrito_novo",
+      "text": "Acabei de me inscrever! Conteúdo top!",
+      "sentiment": {
+        "sentiment": "positive",
+        "scores": {
+          "positive": 1,
+          "negative": 0,
+          "question": 0,
+          "help": 0
+        },
+        "confidence": 1
+      },
+      "keywords": [],
+      "suggested_response": "Obrigado pelo feedback positivo! 🎉 Fico feliz que gostou!",
+      "requires_attention": false,
+      "priority": "normal"
+    }
+  ]
+}
